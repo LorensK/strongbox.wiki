@@ -11,4 +11,5 @@
    * [Arhitecture](Architecture)
    * [Threat Model](Threat-Model)
  * Javadoc
-   * [strongbox-sdk](https://schibsted.github.io/strongbox)
+   * [strongbox-sdk](https://schibsted.github.io/strongbox/javadoc/sdk)
+   * [strongbox-archaius](https://schibsted.github.io/strongbox/javadoc/archaius)
