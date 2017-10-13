@@ -101,12 +101,12 @@ echo "deb http://dl.bintray.com/strongbox/strongbox-deb stretch main" > /etc/apt
 2. Import a GPG signing key:
 On Ubuntu distributions:
 ```
-curl -s 'https://bintray.com/user/downloadSubjectPublicKey?username=bintray' | sudo apt-key add -
+curl -s 'https://bintray.com/user/downloadSubjectPublicKey?username=bintray' | sudo apt-key --keyring strongbox.gpg add -
 ```
 
 On Debian Stretch:
 ```
-wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=bintray | sudo apt-key add -
+wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=bintray | sudo apt-key --keyring strongbox.gpg add -
 ```
 
 3. Store Strongbox GPG signing key in a file, e.g. **/tmp/strongbox.key**:
@@ -144,7 +144,7 @@ yTfMQ9zciWYMMekbGMTpT76Od8kHu4xn+O3a9CGJ1Nh39kHqfiU1piyOszYOdgQn
 
 Import the key:
 ```
-cat /tmp/strongbox.key | sudo apt-key add -
+cat /tmp/strongbox.key | sudo apt-key --keyring strongbox.gpg add -
 ```
 
 4. Update the repository metadata:
