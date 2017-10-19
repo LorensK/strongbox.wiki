@@ -2,6 +2,18 @@
 - [DEB Linux distributions (Ubuntu/Debian)](https://github.schibsted.io/spt-security/strongbox/wiki/Install-Open-Source-Version-of-Strongbox#deb-distributions-ubuntudebian)
 - [macOS](https://github.schibsted.io/spt-security/strongbox/wiki/Install-Open-Source-Version-of-Strongbox#macos)
 
+## RPM Linux distributions (CentOS/Amazon Linux/Redhat/Fedora)
+
+1. Install **strongbox-release** package, which will add Strongbox repository configuration files and GPG keys:
+```
+yum install https://github.com/schibsted/strongbox/raw/repos/strongbox-release-1-1.noarch.rpm
+```
+
+2. Install **strongbox-cli**:
+```
+yum install strongbox-cli
+```
+
 ## RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)
 
 1. Create a **/etc/yum.repos.d/strongbox.repo** with the following content:
