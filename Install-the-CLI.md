@@ -32,7 +32,7 @@ apt-get update && apt-get install strongbox-cli
 
 ## Manual configuration
 
-### RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)
+### RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora) - manual
 
 1. Create a **/etc/yum.repos.d/strongbox.repo** with the following content:
 ```
@@ -109,7 +109,7 @@ OpenJDK Runtime Environment (build 1.8.0_141-b16)
 OpenJDK 64-Bit Server VM (build 25.141-b16, mixed mode)
 ```
 
-## DEB Linux distributions (Ubuntu/Debian)
+## DEB Linux distributions (Ubuntu/Debian) - manual
 
 1. Create Strongbox repository configuration file:
 
