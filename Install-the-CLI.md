@@ -1,7 +1,7 @@
 - [Quick Installation](Install-the-CLI#quick-installation)
-  - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-Open-Source-Version-of-Strongbox#how-to-install-strongbox-on-rpm-distributions-centosamazon-linuxredhatfedora)
-  - [DEB Linux distributions (Ubuntu/Debian)](https://github.schibsted.io/spt-security/strongbox/wiki/Install-Open-Source-Version-of-Strongbox#deb-distributions-ubuntudebian)
-  - [macOS](https://github.schibsted.io/spt-security/strongbox/wiki/Install-Open-Source-Version-of-Strongbox#macos)
+  - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora)
+  - [DEB Linux distributions (Ubuntu/Debian)](Install-Open-Source-Version-of-Strongbox#deb-distributions-ubuntudebian)
+  - [macOS](Install-Open-Source-Version-of-Strongbox#macos)
 - [Manual Installation](Install-the-CLI#manual-installation)
 
 # Quick installation
