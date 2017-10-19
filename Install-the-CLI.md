@@ -2,6 +2,8 @@
 - [DEB Linux distributions (Ubuntu/Debian)](https://github.schibsted.io/spt-security/strongbox/wiki/Install-Open-Source-Version-of-Strongbox#deb-distributions-ubuntudebian)
 - [macOS](https://github.schibsted.io/spt-security/strongbox/wiki/Install-Open-Source-Version-of-Strongbox#macos)
 
+# Quick installation
+
 ## RPM Linux distributions (CentOS/Amazon Linux/Redhat/Fedora)
 
 1. Install **strongbox-release** package, which will add Strongbox repository configuration files and GPG keys:
@@ -14,7 +16,21 @@ yum install https://github.com/schibsted/strongbox/raw/repos/strongbox-release-1
 yum install strongbox-cli
 ```
 
-## RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)
+## RPM Linux distributions (CentOS/Amazon Linux/Redhat/Fedora)
+
+1. Install **strongbox-release** package, which will add Strongbox repository configuration files and GPG keys:
+```
+apt-get install https://github.com/schibsted/strongbox/raw/repos/strongbox-release_1-1_all.deb
+```
+
+2. Install **strongbox-cli**:
+```
+apt-get update && apt-get install strongbox-cli
+```
+
+## Manual configuration
+
+### RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)
 
 1. Create a **/etc/yum.repos.d/strongbox.repo** with the following content:
 ```
@@ -95,22 +111,11 @@ OpenJDK 64-Bit Server VM (build 25.141-b16, mixed mode)
 
 1. Create Strongbox repository configuration file:
 
-For Ubuntu Trusty:
 ```
-echo "deb http://dl.bintray.com/strongbox/strongbox-deb trusty main" > /etc/apt/sources.list.d/strongbox.list
-```
-
-For Ubuntu Xenial:
-```
-echo "deb http://dl.bintray.com/strongbox/strongbox-deb xenial main" > /etc/apt/sources.list.d/strongbox.list
+echo "deb http://dl.bintray.com/strongbox/strongbox-deb debian main" > /etc/apt/sources.list.d/strongbox.list
 ```
 
-For Debian Stretch:
-```
-echo "deb http://dl.bintray.com/strongbox/strongbox-deb stretch main" > /etc/apt/sources.list.d/strongbox.list
-```
-
-2. Import a GPG signing key:
+2. Import a Strongbox DEB repository metadata GPG signing key:
 On Ubuntu distributions:
 ```
 curl -s 'https://bintray.com/user/downloadSubjectPublicKey?username=strongbox' | sudo apt-key --keyring strongbox.gpg add -
