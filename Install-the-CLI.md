@@ -1,7 +1,7 @@
 - [Quick Installation](Install-the-CLI#quick-installation)
   - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora)
   - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian)
-  - [macOS](Install-Open-Source-Version-of-Strongbox#macos)
+  - [macOS](Install-the-CLI#macos)
 - [Manual Installation](Install-the-CLI#manual-installation)
   - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora---manual)
   - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian---manual)
