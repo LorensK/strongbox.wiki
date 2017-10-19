@@ -1,8 +1,10 @@
 - [Quick Installation](Install-the-CLI#quick-installation)
   - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora)
-  - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-distributions-ubuntudebian)
+  - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian)
   - [macOS](Install-Open-Source-Version-of-Strongbox#macos)
 - [Manual Installation](Install-the-CLI#manual-installation)
+  - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora)
+  - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian)
 
 # Quick installation
 
@@ -30,9 +32,25 @@ wget -O /tmp/strongbox-release_1-1_all.deb https://github.com/schibsted/strongbo
 apt-get update && apt-get install strongbox-cli
 ```
 
-## Manual configuration
+## macOS
 
-### RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora) - manual
+As of this moment, we support only tarball installation on macOS. In the future, we plan to add integration with Homebrew.
+
+Download the latest tarball by visiting [download page](https://dl.bintray.com/strongbox/strongbox-generic):
+```
+VERSION=<version>
+curl -Lo ~/Downloads/strongbox-cli-${VERSION}.tar.gz https://dl.bintray.com/strongbox/strongbox-generic/strongbox-cli-${VERSION}.tar.gz
+```
+
+Extract it:
+```
+tar xf ~/Downloads/strongbox-cli-${VERSION}.tar.gz
+```
+
+
+# Manual configuration
+
+## RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora) - manual
 
 1. Create a **/etc/yum.repos.d/strongbox.repo** with the following content:
 ```
@@ -194,18 +212,4 @@ E: Unable to correct problems, you have held broken packages.
 ```
 You will need to install Java 8 on Ubuntu Trusty.
 
-## macOS
-
-As of this moment, we support only tarball installation on macOS. In the future, we plan to add integration with Homebrew.
-
-Download the latest tarball by visiting [download page](https://dl.bintray.com/strongbox/strongbox-generic):
-```
-VERSION=<version>
-curl -Lo ~/Downloads/strongbox-cli-${VERSION}.tar.gz https://dl.bintray.com/strongbox/strongbox-generic/strongbox-cli-${VERSION}.tar.gz
-```
-
-Extract it:
-```
-tar xf ~/Downloads/strongbox-cli-${VERSION}.tar.gz
-```
 
