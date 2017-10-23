@@ -5,6 +5,7 @@
 - [Manual Installation](Install-the-CLI#manual-installation)
   - [RPM Linux distributions (CentOS/Amazon Linux/RedHat/Fedora)](Install-the-CLI#rpm-linux-distributions-centosamazon-linuxredhatfedora---manual)
   - [DEB Linux distributions (Ubuntu/Debian)](Install-the-CLI#deb-linux-distributions-ubuntudebian---manual)
+  - [macOS](Install-the-CLI#macos---manual)
 
 # Quick installation
 
@@ -34,17 +35,16 @@ apt-get update && apt-get install strongbox-cli
 
 ## macOS
 
-As of this moment, we support only tarball installation on macOS. In the future, we plan to add integration with Homebrew.
+Installation via Homebrew.
 
-Download the latest tarball by visiting [download page](https://dl.bintray.com/strongbox/strongbox-generic):
+1. add the Schibsted recipes
 ```
-VERSION=<version>
-curl -Lo ~/Downloads/strongbox-cli-${VERSION}.tar.gz https://dl.bintray.com/strongbox/strongbox-generic/strongbox-cli-${VERSION}.tar.gz
+brew tap schibsted/homebrew-tap
 ```
 
-Extract it:
+2. Install
 ```
-tar xf ~/Downloads/strongbox-cli-${VERSION}.tar.gz
+brew install strongbox
 ```
 
 
@@ -212,4 +212,17 @@ E: Unable to correct problems, you have held broken packages.
 ```
 You will need to install Java 8 on Ubuntu Trusty.
 
+## macOS - manual
 
+As of this moment, we support only tarball installation on macOS. In the future, we plan to add integration with Homebrew.
+
+Download the latest tarball by visiting [download page](https://dl.bintray.com/strongbox/strongbox-generic):
+```
+VERSION=<version>
+curl -Lo ~/Downloads/strongbox-cli-${VERSION}.tar.gz https://dl.bintray.com/strongbox/strongbox-generic/strongbox-cli-${VERSION}.tar.gz
+```
+
+Extract it:
+```
+tar xf ~/Downloads/strongbox-cli-${VERSION}.tar.gz
+```
