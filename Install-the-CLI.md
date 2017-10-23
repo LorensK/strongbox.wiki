@@ -42,7 +42,7 @@ Installation via Homebrew.
 brew tap schibsted/homebrew-tap
 ```
 
-2. Install:
+2. Install **strongbox**:
 ```
 brew install strongbox
 ```
