@@ -37,6 +37,8 @@ apt-get update && apt-get install strongbox-cli
 
 Installation via Homebrew.
 
+*Prerequisite:* [Java/JavaFX](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
 1. Add the Schibsted tap:
 ```
 brew tap schibsted/homebrew-tap https://github.com/schibsted/homebrew-tap.git
