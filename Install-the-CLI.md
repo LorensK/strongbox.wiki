@@ -216,8 +216,6 @@ You will need to install Java 8 on Ubuntu Trusty.
 
 ## macOS - manual
 
-As of this moment, we support only tarball installation on macOS. In the future, we plan to add integration with Homebrew.
-
 Download the latest tarball by visiting [download page](https://dl.bintray.com/strongbox/strongbox-generic):
 ```
 VERSION=<version>
