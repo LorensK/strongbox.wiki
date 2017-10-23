@@ -37,12 +37,12 @@ apt-get update && apt-get install strongbox-cli
 
 Installation via Homebrew.
 
-1. add the Schibsted recipes
+1. Add the Schibsted tap:
 ```
 brew tap schibsted/homebrew-tap
 ```
 
-2. Install
+2. Install:
 ```
 brew install strongbox
 ```
