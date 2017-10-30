@@ -41,7 +41,7 @@ Installation via Homebrew.
 
 1. Add the Schibsted tap:
 ```
-brew tap schibsted/homebrew-tap https://github.com/schibsted/homebrew-tap.git
+brew tap schibsted/homebrew-strongbox https://github.com/schibsted/homebrew-strongbox.git
 ```
 
 2. Install **strongbox**:
