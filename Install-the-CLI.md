@@ -39,7 +39,7 @@ Installation via Homebrew.
 
 *Prerequisite:* [Java/JavaFX](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-1. Add the Schibsted tap:
+1. Add the Strongbox tap:
 ```
 brew tap schibsted/homebrew-strongbox https://github.com/schibsted/homebrew-strongbox.git
 ```
